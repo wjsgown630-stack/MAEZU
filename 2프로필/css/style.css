@@ -229,13 +229,21 @@ a:focus-visible {
   gap: 40px;
   max-width: var(--content-width);
   margin-inline: auto;
-}
+  position: relative;}
+
 
 .project-card {
   position: relative;
   aspect-ratio: 440 / 600;
   overflow: hidden;
   background: #eaeaea;
+}
+
+.back{ 
+  background-color: #fff;
+  position:absolute;
+  left:0;
+  top:0;
 }
 
 .project-card__image {
