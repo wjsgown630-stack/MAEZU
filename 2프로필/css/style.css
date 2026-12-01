@@ -24,6 +24,28 @@ h1, h2, h3, p, dl, dd, figure {
   margin: 0;
 }
 
+button {
+  appearance: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
 img {
   display: block;
   max-width: 100%;
@@ -244,6 +266,27 @@ a:focus-visible {
   position:absolute;
   left:0;
   top:0;
+  gap: 24px;
+  padding-top: 70px;
+  padding-bottom: 70px;
+
+}
+
+.back-btn{
+  display: flex;
+  padding: 10px, 32px;
+  justify-content: center;
+  align-items: center;
+  border:  1px solid rgba(255, 255, 255, 0.80);
+  background: rgba(255,255,255,0);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.back-btn-hover{
+  background: rgba(255, 255, 255, 0.30);
+  transition: 0.3s;
 }
 
 .project-card__image {
@@ -254,6 +297,17 @@ a:focus-visible {
   max-width: none;
   height: 87.666667%;
   object-fit: cover;
+}
+
+.project-popup{
+  display: flex;
+  width: 1440px;
+  height: 1000px;
+  justify-content: flex-end;
+  border: 1px solid #333;
+  background: #fff;
+  position: fixed;
+  top: 0;
 }
 
 .statement {
