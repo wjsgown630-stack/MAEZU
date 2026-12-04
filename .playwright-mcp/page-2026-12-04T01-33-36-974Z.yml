@@ -1,0 +1,877 @@
+- generic [ref=e3]:
+  - progressbar [aria-hidden]
+  - generic [ref=e6]:
+    - navigation "사이트 전체":
+      - generic [ref=e8]:
+        - link "메인 콘텐츠로 건너뛰기" [ref=e9] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "바닥글로 건너뛰기" [ref=e10] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - list "기본 탐색 데스크탑 메뉴" [ref=e11]:
+          - listitem [ref=e12]:
+            - link "behance.net으로 이동" [ref=e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e19]:
+            - link "둘러보기" [ref=e20] [cursor=pointer]:
+              - /url: /?tracking_source=nav20
+          - listitem [ref=e22]:
+            - link "직업" [ref=e23] [cursor=pointer]:
+              - /url: /joblist?tracking_source=nav20
+          - listitem [ref=e25]:
+            - link "클라이언트 작업" [ref=e26] [cursor=pointer]:
+              - /url: /freelance/dashboard?tracking_source=nav20
+          - listitem [ref=e28]:
+            - generic [ref=e29] [cursor=pointer]:
+              - link "리소스" [ref=e32]:
+                - /url: /resources/commissions?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "리소스 옵션 열기"
+          - listitem [ref=e33]
+          - listitem [ref=e35]:
+            - generic [ref=e36] [cursor=pointer]:
+              - link "채용" [ref=e39]:
+                - /url: /hire?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "채용 옵션 열기"
+        - link "지금 구매" [ref=e41] [cursor=pointer]:
+          - /url: /pro?tracking_source=nav20&promoid=MYYBRNSY&comparisonmodal=true
+        - generic [ref=e43]:
+          - link "작업 공유" [ref=e46] [cursor=pointer]:
+            - /url: /portfolio/editor?tracking_source=upload
+          - generic:
+            - generic:
+              - button "내 작업 공유 옵션 열기"
+        - list [ref=e47]:
+          - listitem [ref=e48]:
+            - button "메시지" [ref=e52] [cursor=pointer]:
+              - img "받은 편지함" [ref=e53]
+          - listitem [ref=e58]:
+            - button "알림" [ref=e65] [cursor=pointer]:
+              - img "알림" [ref=e66]
+          - listitem [ref=e72] [cursor=pointer]:
+            - link "전 매주 님의 프로필" [ref=e75]:
+              - /url: https://www.behance.net/f73e175a
+            - generic:
+              - generic:
+                - button "사용자 옵션 열기"
+        - generic [ref=e76]:
+          - link "adobe.com으로 이동" [ref=e79] [cursor=pointer]:
+            - /url: https://www.adobe.com?promoid=RTQCN3LX
+          - generic:
+            - generic:
+              - button "Adobe 옵션 열기"
+    - generic [ref=e91]:
+      - main [ref=e92]:
+        - generic [ref=e94]:
+          - generic [ref=e96]:
+            - button "검색 결과를 필터링하세요. 필터와 결과 사이를 전환하려면 F6 키를 누르세요." [ref=e97] [cursor=pointer]:
+              - generic [ref=e102]: 필터
+            - generic [ref=e105]:
+              - form "Behance 검색" [ref=e111]:
+                - combobox "Behance 검색" [ref=e112]
+              - navigation [ref=e113]:
+                - generic [ref=e114]:
+                  - link "프로젝트" [ref=e115] [cursor=pointer]:
+                    - /url: /search/projects
+                  - link "인물" [ref=e116] [cursor=pointer]:
+                    - /url: /search/users
+                  - link "에셋" [ref=e117] [cursor=pointer]:
+                    - /url: /search/assets
+                  - link "이미지" [ref=e118] [cursor=pointer]:
+                    - /url: /search/images
+                - button "이미지로 검색" [ref=e121] [cursor=pointer]
+            - button "정렬 - Recommended" [ref=e127] [cursor=pointer]:
+              - generic [ref=e131]: 추천
+          - generic [ref=e137]:
+            - generic [ref=e141]:
+              - navigation "카테고리 캐러셀 탐색" [ref=e142]:
+                - list [ref=e143]:
+                  - listitem [ref=e144]:
+                    - link "추천 항목 별 모양 아이콘 For You" [ref=e145] [cursor=pointer]:
+                      - /url: /for_you
+                      - generic [ref=e148]:
+                        - img "추천 항목 별 모양 아이콘" [ref=e149]
+                        - generic [ref=e152]: For You
+                  - listitem [ref=e153]:
+                    - link "팔로잉 하트 아이콘 Following" [ref=e154] [cursor=pointer]:
+                      - /url: /for_you/following
+                      - generic [ref=e157]:
+                        - img "팔로잉 하트 아이콘" [ref=e158]
+                        - generic [ref=e161]: Following
+                  - listitem [ref=e162]:
+                    - link "Behance 추천 아이콘 최고의 Behance" [ref=e163] [cursor=pointer]:
+                      - /url: /galleries/best-of-behance
+                      - generic [ref=e166]:
+                        - img "Behance 추천 아이콘" [ref=e167]
+                        - generic [ref=e170]: 최고의 Behance
+                  - listitem [ref=e171]:
+                    - link "그래픽 디자인" [ref=e172] [cursor=pointer]:
+                      - /url: /galleries/graphic-design
+                  - listitem [ref=e177]:
+                    - link "포토그래피" [ref=e178] [cursor=pointer]:
+                      - /url: /galleries/photography
+                  - listitem [ref=e183]:
+                    - link "일러스트레이션" [ref=e184] [cursor=pointer]:
+                      - /url: /galleries/illustration
+                  - listitem [ref=e189]:
+                    - link "3D Art" [ref=e190] [cursor=pointer]:
+                      - /url: /galleries/3d-art
+                  - listitem [ref=e195]:
+                    - link "UI/UX" [ref=e196] [cursor=pointer]:
+                      - /url: /galleries/ui-ux
+                  - listitem [ref=e201]:
+                    - link "모션" [ref=e202] [cursor=pointer]:
+                      - /url: /galleries/motion
+                  - listitem [ref=e207]:
+                    - link "건축" [ref=e208] [cursor=pointer]:
+                      - /url: /galleries/architecture
+                  - listitem [ref=e213]:
+                    - link "제품 디자인" [ref=e214] [cursor=pointer]:
+                      - /url: /galleries/product-design
+                  - listitem [ref=e219]:
+                    - link "패션" [ref=e220] [cursor=pointer]:
+                      - /url: /galleries/fashion
+                  - listitem [ref=e225]:
+                    - link "광고" [ref=e226] [cursor=pointer]:
+                      - /url: /galleries/advertising
+                  - listitem [ref=e231]:
+                    - link "미술" [ref=e232] [cursor=pointer]:
+                      - /url: /galleries/fine-arts
+                  - listitem [ref=e237]:
+                    - link "공예" [ref=e238] [cursor=pointer]:
+                      - /url: /galleries/crafts
+                  - listitem [ref=e243]:
+                    - link "게임 디자인" [ref=e244] [cursor=pointer]:
+                      - /url: /galleries/game-design
+                  - listitem [ref=e249]:
+                    - link "사운드" [ref=e250] [cursor=pointer]:
+                      - /url: /galleries/sound
+                  - listitem [ref=e255]:
+                    - link "Photoshop" [ref=e256] [cursor=pointer]:
+                      - /url: /galleries/photoshop
+                  - listitem [ref=e261]:
+                    - link "Lightroom" [ref=e262] [cursor=pointer]:
+                      - /url: /galleries/lightroom
+                  - listitem [ref=e267]:
+                    - link "Illustrator" [ref=e268] [cursor=pointer]:
+                      - /url: /galleries/illustrator
+                  - listitem [ref=e273]:
+                    - link "InDesign" [ref=e274] [cursor=pointer]:
+                      - /url: /galleries/indesign
+                  - listitem [ref=e279]:
+                    - link "Premiere Pro" [ref=e280] [cursor=pointer]:
+                      - /url: /galleries/premiere-pro
+                  - listitem [ref=e285]:
+                    - link "After Effects" [ref=e286] [cursor=pointer]:
+                      - /url: /galleries/after-effects
+                  - listitem [ref=e291]:
+                    - link "Stock" [ref=e292] [cursor=pointer]:
+                      - /url: /galleries/stock
+                  - listitem [ref=e297]:
+                    - link "Capture" [ref=e298] [cursor=pointer]:
+                      - /url: /galleries/capture
+                  - listitem [ref=e303]:
+                    - link "Substance 3D Designer" [ref=e304] [cursor=pointer]:
+                      - /url: /galleries/substance-3d-designer
+                  - listitem [ref=e309]:
+                    - link "Substance 3D Painter" [ref=e310] [cursor=pointer]:
+                      - /url: /galleries/substance-3d-painter
+                  - listitem [ref=e315]:
+                    - link "Substance 3D Sampler" [ref=e316] [cursor=pointer]:
+                      - /url: /galleries/substance-3d-sampler
+                  - listitem [ref=e321]:
+                    - link "Substance 3D Stager" [ref=e322] [cursor=pointer]:
+                      - /url: /galleries/substance-3d-stager
+                  - listitem [ref=e327]:
+                    - link "Fresco" [ref=e328] [cursor=pointer]:
+                      - /url: /galleries/fresco
+              - button "항목을 왼쪽으로 하나씩 슬라이드" [ref=e333] [cursor=pointer]
+            - generic [ref=e336]:
+              - generic [ref=e337]:
+                - heading "추천 항목" [level=3] [ref=e338]
+                - generic [ref=e339]:
+                  - button "피드 개인화" [ref=e340] [cursor=pointer]:
+                    - generic [ref=e341]:
+                      - img "리워드 스타 스파크 팁 아이콘" [ref=e343]
+                      - generic [ref=e347]: 피드 개인화
+                  - button "피드를 개인 맞춤화하세요. 항목을 검색하고 팔로우하면 내 피드에 관련 프로젝트가 표시됩니다." [ref=e350] [cursor=pointer]
+              - feed "추천 피드" [ref=e354]:
+                - article [ref=e355]:
+                  - generic "Dcoya - Cyber Phishing Dashboard" [ref=e358]:
+                    - generic [ref=e359]:
+                      - generic [ref=e360]:
+                        - generic [ref=e361]:
+                          - generic:
+                            - img "Dcoya - Cyber Phishing Dashboard"
+                        - generic [ref=e363]:
+                          - link "프로젝트로의 링크 - Dcoya - Cyber Phishing Dashboard" [ref=e364] [cursor=pointer]:
+                            - /url: /gallery/219654445/Dcoya-Cyber-Phishing-Dashboard?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - Dcoya - Cyber Phishing Dashboard" [ref=e365] [cursor=pointer]:
+                            - /url: /gallery/219654445/Dcoya-Cyber-Phishing-Dashboard?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: Dcoya - Cyber Phishing Dashboard
+                          - generic [ref=e367]:
+                            - generic [ref=e368] [cursor=pointer]: 추천 항목
+                            - generic [ref=e370] [cursor=pointer]
+                      - generic [ref=e378]:
+                        - generic [ref=e381]:
+                          - link "Shimon Bar Yacov" [ref=e386] [cursor=pointer]:
+                            - /url: https://www.behance.net/shimon-bar-yacov?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=e390]: Pro
+                        - generic [ref=e392]:
+                          - generic [aria-hidden] [ref=e396]: 1.1천
+                          - generic [ref=e397]: Dcoya - Cyber Phishing Dashboard에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=e400]: 1.8만
+                          - generic [ref=e401]: Dcoya - Cyber Phishing Dashboard에 대해 조회수 NaN회
+                - article [ref=e402]:
+                  - generic "English Learning App Design" [ref=e405]:
+                    - generic [ref=e406]:
+                      - generic [ref=e407]:
+                        - generic [ref=e408]:
+                          - generic:
+                            - img "English Learning App Design"
+                        - generic [ref=e410]:
+                          - link "프로젝트로의 링크 - English Learning App Design" [ref=e411] [cursor=pointer]:
+                            - /url: /gallery/244631757/English-Learning-App-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - English Learning App Design" [ref=e412] [cursor=pointer]:
+                            - /url: /gallery/244631757/English-Learning-App-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: English Learning App Design
+                          - generic [ref=e414]:
+                            - generic [ref=e415] [cursor=pointer]: 추천 항목
+                            - generic [ref=e417] [cursor=pointer]
+                      - generic [ref=e425]:
+                        - generic [ref=e428]:
+                          - link "Alina Shulhouskaya" [ref=e433] [cursor=pointer]:
+                            - /url: https://www.behance.net/alinashulhouskaya?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=e437]: Pro
+                        - generic [ref=e439]:
+                          - generic [aria-hidden] [ref=e443]: 2천
+                          - generic [ref=e444]: English Learning App Design에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=e447]: 3.8만
+                          - generic [ref=e448]: English Learning App Design에 대해 조회수 NaN회
+                - article [ref=e449]:
+                  - generic "Gluco | Glucose & Diabetes Health Dashboard | UI/UX" [ref=e451]:
+                    - generic [ref=e452]:
+                      - generic [ref=e453]:
+                        - generic [ref=e454]:
+                          - generic:
+                            - img "Gluco | Glucose & Diabetes Health Dashboard | UI/UX"
+                        - generic [ref=e456]:
+                          - group "다음에서 추천됨" [ref=e458]:
+                            - link "UI/UX" [ref=e460] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/ui-ux/ui-ux
+                              - img "UI/UX" [ref=e461]
+                          - link "프로젝트로의 링크 - Gluco | Glucose & Diabetes Health Dashboard | UI/UX" [ref=e462] [cursor=pointer]:
+                            - /url: /gallery/257889307/Gluco-Glucose-Diabetes-Health-Dashboard-UIUX?tracking_source=for_you_logged_in_feed_featured_curated_category
+                          - link "프로젝트로의 링크 - Gluco | Glucose & Diabetes Health Dashboard | UI/UX" [ref=e463] [cursor=pointer]:
+                            - /url: /gallery/257889307/Gluco-Glucose-Diabetes-Health-Dashboard-UIUX?tracking_source=for_you_logged_in_feed_featured_curated_category
+                            - text: Gluco | Glucose & Diabetes Health Dashboard | UI/UX
+                      - generic [ref=e464]:
+                        - button "여러 소유자" [ref=e470] [cursor=pointer]
+                        - generic [ref=e472]:
+                          - generic [aria-hidden] [ref=e476]: "182"
+                          - generic [ref=e477]: Gluco | Glucose & Diabetes Health Dashboard | UI/UX에 대해 182개 평가
+                          - generic [aria-hidden] [ref=e480]: 1.6천
+                          - generic [ref=e481]: Gluco | Glucose & Diabetes Health Dashboard | UI/UX에 대해 조회수 NaN회
+                - article [ref=e482]:
+                  - generic "Frequency Breathwork" [ref=e485]:
+                    - generic [ref=e486]:
+                      - generic [ref=e487]:
+                        - generic [ref=e488]:
+                          - generic:
+                            - img "Frequency Breathwork"
+                        - generic [ref=e490]:
+                          - link "프로젝트로의 링크 - Frequency Breathwork" [ref=e491] [cursor=pointer]:
+                            - /url: /gallery/245026483/Frequency-Breathwork?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - Frequency Breathwork" [ref=e492] [cursor=pointer]:
+                            - /url: /gallery/245026483/Frequency-Breathwork?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: Frequency Breathwork
+                          - generic [ref=e494]:
+                            - generic [ref=e495] [cursor=pointer]: 추천 항목
+                            - generic [ref=e497] [cursor=pointer]
+                      - generic [ref=e505]:
+                        - button "여러 소유자" [ref=e511] [cursor=pointer]
+                        - generic [ref=e513]:
+                          - generic [aria-hidden] [ref=e517]: 1.5천
+                          - generic [ref=e518]: Frequency Breathwork에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=e521]: 2.3만
+                          - generic [ref=e522]: Frequency Breathwork에 대해 조회수 NaN회
+                - article [ref=e523]:
+                  - generic "WHATNOW | 약속으로 가는 길, Share Play!" [ref=e526]:
+                    - generic [ref=e527]:
+                      - generic [ref=e528]:
+                        - generic [ref=e529]:
+                          - generic:
+                            - img "WHATNOW | 약속으로 가는 길, Share Play!"
+                        - generic [ref=e531]:
+                          - link "프로젝트로의 링크 - WHATNOW | 약속으로 가는 길, Share Play!" [ref=e532] [cursor=pointer]:
+                            - /url: /gallery/175647815/WHATNOW-Share-Play?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - WHATNOW | 약속으로 가는 길, Share Play!" [ref=e533] [cursor=pointer]:
+                            - /url: /gallery/175647815/WHATNOW-Share-Play?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: WHATNOW | 약속으로 가는 길, Share Play!
+                          - generic [ref=e535]:
+                            - generic [ref=e536] [cursor=pointer]: 추천 항목
+                            - generic [ref=e538] [cursor=pointer]
+                      - generic [ref=e546]:
+                        - button "여러 소유자" [ref=e552] [cursor=pointer]
+                        - generic [ref=e554]:
+                          - generic [aria-hidden] [ref=e558]: "500"
+                          - generic [ref=e559]: WHATNOW | 약속으로 가는 길, Share Play!에 대해 500개 평가
+                          - generic [aria-hidden] [ref=e562]: 1.9만
+                          - generic [ref=e563]: WHATNOW | 약속으로 가는 길, Share Play!에 대해 조회수 NaN회
+                - article [ref=e564]:
+                  - generic "2023 PORFOLIO" [ref=e567]:
+                    - generic [ref=e568]:
+                      - generic [ref=e569]:
+                        - generic [ref=e570]:
+                          - generic:
+                            - img "2023 PORFOLIO"
+                        - generic [ref=e572]:
+                          - link "프로젝트로의 링크 - 2023 PORFOLIO" [ref=e573] [cursor=pointer]:
+                            - /url: /gallery/187000003/2023-PORFOLIO?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - 2023 PORFOLIO" [ref=e574] [cursor=pointer]:
+                            - /url: /gallery/187000003/2023-PORFOLIO?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: 2023 PORFOLIO
+                          - generic [ref=e576]:
+                            - generic [ref=e577] [cursor=pointer]: 추천 항목
+                            - generic [ref=e579] [cursor=pointer]
+                      - generic [ref=e587]:
+                        - link "이 수정" [ref=e595] [cursor=pointer]:
+                          - /url: https://www.behance.net/sjjl0jjs?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=e597]:
+                          - generic [aria-hidden] [ref=e601]: "508"
+                          - generic [ref=e602]: 2023 PORFOLIO에 대해 508개 평가
+                          - generic [aria-hidden] [ref=e605]: 3.3만
+                          - generic [ref=e606]: 2023 PORFOLIO에 대해 조회수 NaN회
+                - article [ref=e607]:
+                  - generic "Sangmin Kim Design Portfolio BX, UX Design" [ref=e610]:
+                    - generic [ref=e611]:
+                      - generic [ref=e612]:
+                        - generic [ref=e613]:
+                          - generic:
+                            - img "Sangmin Kim Design Portfolio BX, UX Design"
+                        - generic [ref=e615]:
+                          - link "프로젝트로의 링크 - Sangmin Kim Design Portfolio BX, UX Design" [ref=e616] [cursor=pointer]:
+                            - /url: /gallery/161369875/Sangmin-Kim-Design-Portfolio-BX-UX-Design?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - Sangmin Kim Design Portfolio BX, UX Design" [ref=e617] [cursor=pointer]:
+                            - /url: /gallery/161369875/Sangmin-Kim-Design-Portfolio-BX-UX-Design?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: Sangmin Kim Design Portfolio BX, UX Design
+                          - generic [ref=e619]:
+                            - generic [ref=e620] [cursor=pointer]: 추천 항목
+                            - generic [ref=e622] [cursor=pointer]
+                      - generic [ref=e630]:
+                        - link "김 상민" [ref=e638] [cursor=pointer]:
+                          - /url: https://www.behance.net/kdals159d0fc?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=e640]:
+                          - generic [aria-hidden] [ref=e644]: "356"
+                          - generic [ref=e645]: Sangmin Kim Design Portfolio BX, UX Design에 대해 356개 평가
+                          - generic [aria-hidden] [ref=e648]: 3.3만
+                          - generic [ref=e649]: Sangmin Kim Design Portfolio BX, UX Design에 대해 조회수 NaN회
+                - article [ref=e650]:
+                  - generic "Studio Uzi - Web Design" [ref=e653]:
+                    - generic [ref=e654]:
+                      - generic [ref=e655]:
+                        - generic [ref=e656]:
+                          - generic:
+                            - img "Studio Uzi - Web Design"
+                        - generic [ref=e658]:
+                          - link "프로젝트로의 링크 - Studio Uzi - Web Design" [ref=e659] [cursor=pointer]:
+                            - /url: /gallery/220331713/Studio-Uzi-Web-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - Studio Uzi - Web Design" [ref=e660] [cursor=pointer]:
+                            - /url: /gallery/220331713/Studio-Uzi-Web-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: Studio Uzi - Web Design
+                          - generic [ref=e662]:
+                            - generic [ref=e663] [cursor=pointer]: 추천 항목
+                            - generic [ref=e665] [cursor=pointer]
+                      - generic [ref=e673]:
+                        - button "여러 소유자" [ref=e679] [cursor=pointer]
+                        - generic [ref=e681]:
+                          - generic [aria-hidden] [ref=e685]: 1.5천
+                          - generic [ref=e686]: Studio Uzi - Web Design에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=e689]: 2만
+                          - generic [ref=e690]: Studio Uzi - Web Design에 대해 조회수 NaN회
+                - article [ref=e691]:
+                  - generic "501 - Photographer's Home Theatre branding" [ref=e694]:
+                    - generic [ref=e695]:
+                      - generic [ref=e696]:
+                        - generic [ref=e697]:
+                          - generic:
+                            - img "501 - Photographer's Home Theatre branding"
+                        - generic [ref=e699]:
+                          - link "프로젝트로의 링크 - 501 - Photographer's Home Theatre branding" [ref=e700] [cursor=pointer]:
+                            - /url: /gallery/210975443/501-Photographers-Home-Theatre-branding?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - 501 - Photographer's Home Theatre branding" [ref=e701] [cursor=pointer]:
+                            - /url: /gallery/210975443/501-Photographers-Home-Theatre-branding?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: 501 - Photographer's Home Theatre branding
+                          - generic [ref=e703]:
+                            - generic [ref=e704] [cursor=pointer]: 추천 항목
+                            - generic [ref=e706] [cursor=pointer]
+                      - generic [ref=e714]:
+                        - button "여러 소유자" [ref=e720] [cursor=pointer]
+                        - generic [ref=e722]:
+                          - generic [aria-hidden] [ref=e726]: "212"
+                          - generic [ref=e727]: 501 - Photographer's Home Theatre branding에 대해 212개 평가
+                          - generic [aria-hidden] [ref=e730]: 6.8천
+                          - generic [ref=e731]: 501 - Photographer's Home Theatre branding에 대해 조회수 NaN회
+                - article [ref=e732]
+                - article [ref=e737]:
+                  - 'generic "Kote: Booking and Operations Platform for Hard Treks" [ref=e740]':
+                    - generic [ref=e741]:
+                      - generic [ref=e742]:
+                        - generic [ref=e743]:
+                          - generic:
+                            - 'img "Kote: Booking and Operations Platform for Hard Treks"'
+                        - generic [ref=e745]:
+                          - 'link "프로젝트로의 링크 - Kote: Booking and Operations Platform for Hard Treks" [ref=e746] [cursor=pointer]':
+                            - /url: /gallery/259005239/Kote-Booking-and-Operations-Platform-for-Hard-Treks?tracking_source=for_you_logged_in_feed_boosted&bid=342409
+                          - 'link "프로젝트로의 링크 - Kote: Booking and Operations Platform for Hard Treks" [ref=e747] [cursor=pointer]':
+                            - /url: /gallery/259005239/Kote-Booking-and-Operations-Platform-for-Hard-Treks?tracking_source=for_you_logged_in_feed_boosted
+                            - text: "Kote: Booking and Operations Platform for Hard Treks"
+                          - generic [ref=e748]: 홍보됨
+                      - generic [ref=e752]:
+                        - generic [ref=e755]:
+                          - link "Iryna Chelombitko" [ref=e760] [cursor=pointer]:
+                            - /url: https://www.behance.net/Iryna_chelombitko?tracking_source=for_you_logged_in_feed_boosted
+                          - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=e764]: Pro
+                        - generic [ref=e766]:
+                          - generic [aria-hidden] [ref=e770]: "1"
+                          - generic [ref=e771]: "Kote: Booking and Operations Platform for Hard Treks에 대해 1개 평가"
+                          - generic [aria-hidden] [ref=e774]: "5"
+                          - generic [ref=e775]: "Kote: Booking and Operations Platform for Hard Treks에 대해 조회수 5회"
+                - article [ref=e776]:
+                  - generic "SPYLT" [ref=e779]:
+                    - generic [ref=e780]:
+                      - generic [ref=e781]:
+                        - generic [ref=e782]:
+                          - generic:
+                            - img "SPYLT"
+                        - generic [ref=e784]:
+                          - link "프로젝트로의 링크 - SPYLT" [ref=e785] [cursor=pointer]:
+                            - /url: /gallery/240496101/SPYLT?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - SPYLT" [ref=e786] [cursor=pointer]:
+                            - /url: /gallery/240496101/SPYLT?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: SPYLT
+                          - generic [ref=e788]:
+                            - generic [ref=e789] [cursor=pointer]: 추천 항목
+                            - generic [ref=e791] [cursor=pointer]
+                      - generic [ref=e799]:
+                        - button "여러 소유자" [ref=e805] [cursor=pointer]
+                        - generic [ref=e807]:
+                          - generic [aria-hidden] [ref=e811]: "536"
+                          - generic [ref=e812]: SPYLT에 대해 536개 평가
+                          - generic [aria-hidden] [ref=e815]: 8.9천
+                          - generic [ref=e816]: SPYLT에 대해 조회수 NaN회
+                - article [ref=e817]:
+                  - generic "Hatom Website" [ref=e820]:
+                    - generic [ref=e821]:
+                      - generic [ref=e822]:
+                        - generic [ref=e823]:
+                          - generic:
+                            - img "Hatom Website"
+                        - generic [ref=e825]:
+                          - link "프로젝트로의 링크 - Hatom Website" [ref=e826] [cursor=pointer]:
+                            - /url: /gallery/212719895/Hatom-Website?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - Hatom Website" [ref=e827] [cursor=pointer]:
+                            - /url: /gallery/212719895/Hatom-Website?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: Hatom Website
+                          - generic [ref=e829]:
+                            - generic [ref=e830] [cursor=pointer]: 추천 항목
+                            - generic [ref=e832] [cursor=pointer]
+                      - generic [ref=e840]:
+                        - button "여러 소유자" [ref=e846] [cursor=pointer]
+                        - generic [ref=e848]:
+                          - generic [aria-hidden] [ref=e852]: 1.1천
+                          - generic [ref=e853]: Hatom Website에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=e856]: 1.4만
+                          - generic [ref=e857]: Hatom Website에 대해 조회수 NaN회
+                - article [ref=e858]:
+                  - generic "2022 PORTFOLIO /2022 포트폴리오" [ref=e861]:
+                    - generic [ref=e862]:
+                      - generic [ref=e863]:
+                        - generic [ref=e864]:
+                          - generic:
+                            - img "2022 PORTFOLIO /2022 포트폴리오"
+                        - generic [ref=e866]:
+                          - link "프로젝트로의 링크 - 2022 PORTFOLIO /2022 포트폴리오" [ref=e867] [cursor=pointer]:
+                            - /url: /gallery/156760561/2022-PORTFOLIO-2022-?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - 2022 PORTFOLIO /2022 포트폴리오" [ref=e868] [cursor=pointer]:
+                            - /url: /gallery/156760561/2022-PORTFOLIO-2022-?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: 2022 PORTFOLIO /2022 포트폴리오
+                          - generic [ref=e870]:
+                            - generic [ref=e871] [cursor=pointer]: 추천 항목
+                            - generic [ref=e873] [cursor=pointer]
+                      - generic [ref=e881]:
+                        - link "김 예지" [ref=e889] [cursor=pointer]:
+                          - /url: https://www.behance.net/06fee3d4?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=e891]:
+                          - generic [aria-hidden] [ref=e895]: "489"
+                          - generic [ref=e896]: 2022 PORTFOLIO /2022 포트폴리오에 대해 489개 평가
+                          - generic [aria-hidden] [ref=e899]: 3만
+                          - generic [ref=e900]: 2022 PORTFOLIO /2022 포트폴리오에 대해 조회수 NaN회
+                - article [ref=e901]:
+                  - generic "Loxsa® App" [ref=e903]:
+                    - generic [ref=e904]:
+                      - generic [ref=e905]:
+                        - generic [ref=e906]:
+                          - generic:
+                            - img "Loxsa® App"
+                        - generic [ref=e908]:
+                          - group "다음에서 추천됨" [ref=e910]:
+                            - link "UI/UX" [ref=e912] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/ui-ux/ui-ux
+                              - img "UI/UX" [ref=e913]
+                          - link "프로젝트로의 링크 - Loxsa® App" [ref=e914] [cursor=pointer]:
+                            - /url: /gallery/175621929/Loxsa-App?tracking_source=for_you_logged_in_feed_featured_curated_category
+                          - link "프로젝트로의 링크 - Loxsa® App" [ref=e915] [cursor=pointer]:
+                            - /url: /gallery/175621929/Loxsa-App?tracking_source=for_you_logged_in_feed_featured_curated_category
+                            - text: Loxsa® App
+                      - generic [ref=e916]:
+                        - link "Arthur Galustyan" [ref=e924] [cursor=pointer]:
+                          - /url: https://www.behance.net/Gaartu?tracking_source=for_you_logged_in_feed_featured_curated_category
+                        - generic [ref=e926]:
+                          - generic [aria-hidden] [ref=e930]: "809"
+                          - generic [ref=e931]: Loxsa® App에 대해 809개 평가
+                          - generic [aria-hidden] [ref=e934]: 6.5천
+                          - generic [ref=e935]: Loxsa® App에 대해 조회수 NaN회
+                - article [ref=e936]:
+                  - generic "Yesterday (Noir II)" [ref=e939]:
+                    - generic [ref=e940]:
+                      - generic [ref=e941]:
+                        - generic [ref=e942]:
+                          - generic:
+                            - img "Yesterday (Noir II)"
+                        - generic [ref=e944]:
+                          - link "프로젝트로의 링크 - Yesterday (Noir II)" [ref=e945] [cursor=pointer]:
+                            - /url: /gallery/119721291/Yesterday-(Noir-II)?tracking_source=for_you_logged_in_feed_boosted&bid=342401
+                          - link "프로젝트로의 링크 - Yesterday (Noir II)" [ref=e946] [cursor=pointer]:
+                            - /url: /gallery/119721291/Yesterday-(Noir-II)?tracking_source=for_you_logged_in_feed_boosted
+                            - text: Yesterday (Noir II)
+                          - generic [ref=e947]: 홍보됨
+                      - generic [ref=e951]:
+                        - generic [ref=e954]:
+                          - link "Jing Zhang" [ref=e959] [cursor=pointer]:
+                            - /url: https://www.behance.net/mazakii?tracking_source=for_you_logged_in_feed_boosted
+                          - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=e963]: Pro
+                        - generic [ref=e965]:
+                          - generic [aria-hidden] [ref=e969]: "798"
+                          - generic [ref=e970]: Yesterday (Noir II)에 대해 798개 평가
+                          - generic [aria-hidden] [ref=e973]: 8.4천
+                          - generic [ref=e974]: Yesterday (Noir II)에 대해 조회수 NaN회
+                - article [ref=e975]:
+                  - generic "LOOP — Fashion E-commerce, Branding & Web Design" [ref=e978]:
+                    - generic [ref=e979]:
+                      - generic [ref=e980]:
+                        - generic [ref=e981]:
+                          - generic:
+                            - img "LOOP — Fashion E-commerce, Branding & Web Design"
+                        - generic [ref=e983]:
+                          - link "프로젝트로의 링크 - LOOP — Fashion E-commerce, Branding & Web Design" [ref=e984] [cursor=pointer]:
+                            - /url: /gallery/241787329/LOOP-Fashion-E-commerce-Branding-Web-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - LOOP — Fashion E-commerce, Branding & Web Design" [ref=e985] [cursor=pointer]:
+                            - /url: /gallery/241787329/LOOP-Fashion-E-commerce-Branding-Web-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: LOOP — Fashion E-commerce, Branding & Web Design
+                          - generic [ref=e987]:
+                            - generic [ref=e988] [cursor=pointer]: 추천 항목
+                            - generic [ref=e990] [cursor=pointer]
+                      - generic [ref=e998]:
+                        - generic [ref=e1001]:
+                          - link "Sigma Software Design" [ref=e1006] [cursor=pointer]:
+                            - /url: https://www.behance.net/sigmasoftwaredesign?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=e1010]: Pro
+                        - generic [ref=e1012]:
+                          - generic [aria-hidden] [ref=e1016]: "954"
+                          - generic [ref=e1017]: LOOP — Fashion E-commerce, Branding & Web Design에 대해 954개 평가
+                          - generic [aria-hidden] [ref=e1020]: 1.7만
+                          - generic [ref=e1021]: LOOP — Fashion E-commerce, Branding & Web Design에 대해 조회수 NaN회
+                - article [ref=e1022]:
+                  - generic "US Laser - B2B Manufacturing Website Design" [ref=e1024]:
+                    - generic [ref=e1025]:
+                      - generic [ref=e1026]:
+                        - generic [ref=e1027]:
+                          - generic:
+                            - img "US Laser - B2B Manufacturing Website Design"
+                        - generic [ref=e1029]:
+                          - group "다음에서 추천됨" [ref=e1031]:
+                            - link "UI/UX" [ref=e1033] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/ui-ux/ui-ux
+                              - img "UI/UX" [ref=e1034]
+                          - link "프로젝트로의 링크 - US Laser - B2B Manufacturing Website Design" [ref=e1035] [cursor=pointer]:
+                            - /url: /gallery/258731607/US-Laser-B2B-Manufacturing-Website-Design?tracking_source=for_you_logged_in_feed_featured_curated_category
+                          - link "프로젝트로의 링크 - US Laser - B2B Manufacturing Website Design" [ref=e1036] [cursor=pointer]:
+                            - /url: /gallery/258731607/US-Laser-B2B-Manufacturing-Website-Design?tracking_source=for_you_logged_in_feed_featured_curated_category
+                            - text: US Laser - B2B Manufacturing Website Design
+                      - generic [ref=e1037]:
+                        - button "여러 소유자" [ref=e1043] [cursor=pointer]
+                        - generic [ref=e1045]:
+                          - generic [aria-hidden] [ref=e1049]: "337"
+                          - generic [ref=e1050]: US Laser - B2B Manufacturing Website Design에 대해 337개 평가
+                          - generic [aria-hidden] [ref=e1053]: 3.6천
+                          - generic [ref=e1054]: US Laser - B2B Manufacturing Website Design에 대해 조회수 NaN회
+                - article [ref=e1055]:
+                  - generic "STEREOTYPE. WEB-SITE" [ref=e1058]:
+                    - generic [ref=e1059]:
+                      - generic [ref=e1060]:
+                        - generic [ref=e1061]:
+                          - generic:
+                            - img "STEREOTYPE. WEB-SITE"
+                        - generic [ref=e1063]:
+                          - link "프로젝트로의 링크 - STEREOTYPE. WEB-SITE" [ref=e1064] [cursor=pointer]:
+                            - /url: /gallery/207981491/STEREOTYPE-WEB-SITE?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - STEREOTYPE. WEB-SITE" [ref=e1065] [cursor=pointer]:
+                            - /url: /gallery/207981491/STEREOTYPE-WEB-SITE?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: STEREOTYPE. WEB-SITE
+                          - generic [ref=e1067]:
+                            - generic [ref=e1068] [cursor=pointer]: 추천 항목
+                            - generic [ref=e1070] [cursor=pointer]
+                      - generic [ref=e1078]:
+                        - button "여러 소유자" [ref=e1084] [cursor=pointer]
+                        - generic [ref=e1086]:
+                          - generic [aria-hidden] [ref=e1090]: "908"
+                          - generic [ref=e1091]: STEREOTYPE. WEB-SITE에 대해 908개 평가
+                          - generic [aria-hidden] [ref=e1094]: 1.4만
+                          - generic [ref=e1095]: STEREOTYPE. WEB-SITE에 대해 조회수 NaN회
+                - article [ref=e1096]:
+                  - generic "lifeOS – Personal AI Agents App & UX UI Design" [ref=e1099]:
+                    - generic [ref=e1100]:
+                      - generic [ref=e1101]:
+                        - generic [ref=e1102]:
+                          - generic:
+                            - img "lifeOS – Personal AI Agents App & UX UI Design"
+                        - generic [ref=e1104]:
+                          - link "프로젝트로의 링크 - lifeOS – Personal AI Agents App & UX UI Design" [ref=e1105] [cursor=pointer]:
+                            - /url: /gallery/245997061/lifeOS-Personal-AI-Agents-App-UX-UI-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - lifeOS – Personal AI Agents App & UX UI Design" [ref=e1106] [cursor=pointer]:
+                            - /url: /gallery/245997061/lifeOS-Personal-AI-Agents-App-UX-UI-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: lifeOS – Personal AI Agents App & UX UI Design
+                          - generic [ref=e1108]:
+                            - generic [ref=e1109] [cursor=pointer]: 추천 항목
+                            - generic [ref=e1111] [cursor=pointer]
+                      - generic [ref=e1119]:
+                        - button "여러 소유자" [ref=e1125] [cursor=pointer]
+                        - generic [ref=e1127]:
+                          - generic [aria-hidden] [ref=e1131]: 2천
+                          - generic [ref=e1132]: lifeOS – Personal AI Agents App & UX UI Design에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=e1135]: 4.8만
+                          - generic [ref=e1136]: lifeOS – Personal AI Agents App & UX UI Design에 대해 조회수 NaN회
+                - article [ref=e1137]:
+                  - generic "2023 portfolio" [ref=e1140]:
+                    - generic [ref=e1141]:
+                      - generic [ref=e1142]:
+                        - generic [ref=e1143]:
+                          - generic:
+                            - img "2023 portfolio"
+                        - generic [ref=e1145]:
+                          - link "프로젝트로의 링크 - 2023 portfolio" [ref=e1146] [cursor=pointer]:
+                            - /url: /gallery/167499531/2023-portfolio?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - 2023 portfolio" [ref=e1147] [cursor=pointer]:
+                            - /url: /gallery/167499531/2023-portfolio?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: 2023 portfolio
+                          - generic [ref=e1149]:
+                            - generic [ref=e1150] [cursor=pointer]: 추천 항목
+                            - generic [ref=e1152] [cursor=pointer]
+                      - generic [ref=e1160]:
+                        - link "Summer Yoon" [ref=e1168] [cursor=pointer]:
+                          - /url: https://www.behance.net/Branding_yoondain?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=e1170]:
+                          - generic [aria-hidden] [ref=e1174]: "455"
+                          - generic [ref=e1175]: 2023 portfolio에 대해 455개 평가
+                          - generic [aria-hidden] [ref=e1178]: 2.2만
+                          - generic [ref=e1179]: 2023 portfolio에 대해 조회수 NaN회
+                - article [ref=e1180]:
+                  - generic "2025 디자인 포트폴리오 Design Portfolio" [ref=e1183]:
+                    - generic [ref=e1184]:
+                      - generic [ref=e1185]:
+                        - generic [ref=e1186]:
+                          - generic:
+                            - img "2025 디자인 포트폴리오 Design Portfolio"
+                        - generic [ref=e1188]:
+                          - link "프로젝트로의 링크 - 2025 디자인 포트폴리오 Design Portfolio" [ref=e1189] [cursor=pointer]:
+                            - /url: /gallery/225783615/2025-Design-Portfolio?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - 2025 디자인 포트폴리오 Design Portfolio" [ref=e1190] [cursor=pointer]:
+                            - /url: /gallery/225783615/2025-Design-Portfolio?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: 2025 디자인 포트폴리오 Design Portfolio
+                          - generic [ref=e1192]:
+                            - generic [ref=e1193] [cursor=pointer]: 추천 항목
+                            - generic [ref=e1195] [cursor=pointer]
+                      - generic [ref=e1203]:
+                        - link "이 하나" [ref=e1211] [cursor=pointer]:
+                          - /url: https://www.behance.net/hanaleee?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=e1213]:
+                          - generic [aria-hidden] [ref=e1217]: 2.6천
+                          - generic [ref=e1218]: 2025 디자인 포트폴리오 Design Portfolio에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=e1221]: 13.7만
+                          - generic [ref=e1222]: 2025 디자인 포트폴리오 Design Portfolio에 대해 조회수 NaN회
+                - article [ref=e1223]:
+                  - generic "AI Education Platform| Modern Web design | UX/UI" [ref=e1226]:
+                    - generic [ref=e1227]:
+                      - generic [ref=e1228]:
+                        - generic [ref=e1229]:
+                          - generic:
+                            - img "AI Education Platform| Modern Web design | UX/UI"
+                        - generic [ref=e1231]:
+                          - link "프로젝트로의 링크 - AI Education Platform| Modern Web design | UX/UI" [ref=e1232] [cursor=pointer]:
+                            - /url: /gallery/244489845/AI-Education-Platform-Modern-Web-design-UXUI?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - AI Education Platform| Modern Web design | UX/UI" [ref=e1233] [cursor=pointer]:
+                            - /url: /gallery/244489845/AI-Education-Platform-Modern-Web-design-UXUI?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: AI Education Platform| Modern Web design | UX/UI
+                          - generic [ref=e1235]:
+                            - generic [ref=e1236] [cursor=pointer]: 추천 항목
+                            - generic [ref=e1238] [cursor=pointer]
+                      - generic [ref=e1246]:
+                        - button "여러 소유자" [ref=e1252] [cursor=pointer]
+                        - generic [ref=e1254]:
+                          - generic [aria-hidden] [ref=e1258]: 1.5천
+                          - generic [ref=e1259]: AI Education Platform| Modern Web design | UX/UI에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=e1262]: 2.9만
+                          - generic [ref=e1263]: AI Education Platform| Modern Web design | UX/UI에 대해 조회수 NaN회
+                - article [ref=e1264]:
+                  - generic "고훈 | 브랜드 디자인 포트폴리오" [ref=e1267]:
+                    - generic [ref=e1268]:
+                      - generic [ref=e1269]:
+                        - generic [ref=e1270]:
+                          - generic:
+                            - img "고훈 | 브랜드 디자인 포트폴리오"
+                        - generic [ref=e1272]:
+                          - link "프로젝트로의 링크 - 고훈 | 브랜드 디자인 포트폴리오" [ref=e1273] [cursor=pointer]:
+                            - /url: /gallery/189317765/_?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - 고훈 | 브랜드 디자인 포트폴리오" [ref=e1274] [cursor=pointer]:
+                            - /url: /gallery/189317765/_?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: 고훈 | 브랜드 디자인 포트폴리오
+                          - generic [ref=e1276]:
+                            - generic [ref=e1277] [cursor=pointer]: 추천 항목
+                            - generic [ref=e1279] [cursor=pointer]
+                      - generic [ref=e1287]:
+                        - generic [ref=e1290]:
+                          - link "고 훈" [ref=e1295] [cursor=pointer]:
+                            - /url: https://www.behance.net/gohoon?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=e1299]: Pro
+                        - generic [ref=e1301]:
+                          - generic [aria-hidden] [ref=e1305]: "992"
+                          - generic [ref=e1306]: 고훈 | 브랜드 디자인 포트폴리오에 대해 992개 평가
+                          - generic [aria-hidden] [ref=e1309]: 5.4만
+                          - generic [ref=e1310]: 고훈 | 브랜드 디자인 포트폴리오에 대해 조회수 NaN회
+                - article [ref=e1311]:
+                  - generic "2022 design porfolio" [ref=e1314]:
+                    - generic [ref=e1315]:
+                      - generic [ref=e1316]:
+                        - generic [ref=e1317]:
+                          - generic:
+                            - img "2022 design porfolio"
+                        - generic [ref=e1319]:
+                          - link "프로젝트로의 링크 - 2022 design porfolio" [ref=e1320] [cursor=pointer]:
+                            - /url: /gallery/165569019/2022-design-porfolio?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - 2022 design porfolio" [ref=e1321] [cursor=pointer]:
+                            - /url: /gallery/165569019/2022-design-porfolio?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: 2022 design porfolio
+                          - generic [ref=e1323]:
+                            - generic [ref=e1324] [cursor=pointer]: 추천 항목
+                            - generic [ref=e1326] [cursor=pointer]
+                      - generic [ref=e1334]:
+                        - link "곽 준영" [ref=e1342] [cursor=pointer]:
+                          - /url: https://www.behance.net/rhkrdndud08937?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=e1344]:
+                          - generic [aria-hidden] [ref=e1348]: "357"
+                          - generic [ref=e1349]: 2022 design porfolio에 대해 357개 평가
+                          - generic [aria-hidden] [ref=e1352]: 2.2만
+                          - generic [ref=e1353]: 2022 design porfolio에 대해 조회수 NaN회
+                - article [ref=e1354]:
+                  - generic [ref=e1356]:
+                    - generic [ref=e1357]:
+                      - generic [ref=e1358]:
+                        - generic [ref=e1360]:
+                          - link [ref=e1361] [cursor=pointer]:
+                            - /url: https://www.behance.net/f73e175a
+                            - img "전 매주 님의 프로필" [ref=e1362]
+                          - generic [ref=e1363]: Pro
+                        - generic [ref=e1366]: 지금 Pro로 업그레이드
+                      - generic [ref=e1367]: 고급 분석, 0% 플랫폼 수수료 및 다양한 기능을 통해 크리에이티브 경력을 쌓고 더 많은 사람들이 내 작품을 볼 수 있도록 하세요.
+                      - button "지금 구매" [ref=e1368] [cursor=pointer]
+                    - generic [ref=e1370]:
+                      - button "항목을 왼쪽으로 슬라이드" [ref=e1371] [cursor=pointer]
+                      - list [ref=e1375]:
+                        - listitem [ref=e1376]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=e1377] [cursor=pointer]:
+                            - /url: /pro
+                            - img "최고의 작품을 강조하고 적시에 사람들의 시선을 한 눈에 사로잡으세요." [ref=e1378]
+                            - generic [ref=e1383]:
+                              - generic [ref=e1384]: 프로젝트 부스트
+                              - generic [ref=e1385]: 최고의 작품을 강조하고 적시에 사람들의 시선을 한 눈에 사로잡으세요.
+                        - listitem [ref=e1386]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=e1387] [cursor=pointer]:
+                            - /url: /pro
+                            - img "대상자를 더 효과적으로 이해하세요. 누가 내 작업과 상호 작용하고, 가장 많이 사용하는 검색어가 무엇인지 등을 확인하세요." [ref=e1388]
+                            - generic [ref=e1389]:
+                              - img "AnalyticsGraph" [ref=e1391]
+                              - generic [ref=e1403]:
+                                - generic [ref=e1404]: 고급 분석
+                                - generic [ref=e1405]: 대상자를 더 효과적으로 이해하세요. 누가 내 작업과 상호 작용하고, 가장 많이 사용하는 검색어가 무엇인지 등을 확인하세요.
+                        - listitem [ref=e1406]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=e1407] [cursor=pointer]:
+                            - /url: /pro
+                            - img "Behance에서 자산 판매, 프리랜서 채용 거래 및 구독을 통해 더 많은 수익을 창출하세요." [ref=e1408]
+                            - generic [ref=e1409]:
+                              - img "priceTag" [ref=e1411]
+                              - generic [ref=e1418]:
+                                - generic [ref=e1419]: 플랫폼 수수료 0%
+                                - generic [ref=e1420]: Behance에서 자산 판매, 프리랜서 채용 거래 및 구독을 통해 더 많은 수익을 창출하세요.
+                        - listitem [ref=e1421]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=e1422] [cursor=pointer]:
+                            - /url: /pro
+                            - img "Behance 프로필과 동기화된 나만의 맞춤형 Portfolio 웹 사이트에서 작품을 선보이세요." [ref=e1423]
+                            - generic [ref=e1424]:
+                              - img "MouseClick" [ref=e1426]
+                              - generic [ref=e1436]:
+                                - generic [ref=e1437]: Adobe Portfolio
+                                - generic [ref=e1438]: Behance 프로필과 동기화된 나만의 맞춤형 Portfolio 웹 사이트에서 작품을 선보이세요.
+                        - listitem [ref=e1439]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=e1440] [cursor=pointer]:
+                            - /url: /pro
+                            - img "내 프로젝트를 조회하는 사람들을 더욱 효과적으로 제어할 수 있으며 크리에이티브 경력을 알리고 성장시키는 데 도움이 되는 더 많은 기능을 이용할 수 있습니다." [ref=e1441]
+                            - generic [ref=e1442]:
+                              - img "CalendarTime" [ref=e1444]
+                              - generic [ref=e1453]:
+                                - generic [ref=e1454]: Behance에서 돋보이기
+                                - generic [ref=e1455]: 내 프로젝트를 조회하는 사람들을 더욱 효과적으로 제어할 수 있으며 크리에이티브 경력을 알리고 성장시키는 데 도움이 되는 더 많은 기능을 이용할 수 있습니다.
+      - contentinfo "기본" [ref=e1456]:
+        - generic [ref=e1457]:
+          - link "메인 콘텐츠로 이동" [ref=e1458] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - button "Behance 추가 정보" [ref=e1462] [cursor=pointer]
+          - 'button "현재 선택된 언어: 한국어" [ref=e1466] [cursor=pointer]':
+            - generic [ref=e1471]: 한국어
+          - list [ref=e1473]:
+            - listitem [ref=e1474] [cursor=pointer]:
+              - link [ref=e1475]:
+                - /url: /pro?tracking_source=footer_pro_marketing_page_for_you
+                - paragraph [ref=e1476]: Behance Pro 사용해 보기
+          - list [ref=e1478]:
+            - listitem [ref=e1479]:
+              - link [ref=e1480] [cursor=pointer]:
+                - /url: https://www.adobe.com/legal/terms.html
+                - paragraph [ref=e1481]: 사용약관
+            - listitem [ref=e1482]:
+              - link [ref=e1483] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy.html
+                - paragraph [ref=e1484]: 개인정보
+            - listitem [ref=e1485]:
+              - link [ref=e1486] [cursor=pointer]:
+                - /url: /misc/community?tracking_source=footer_infinity_for_you
+                - paragraph [ref=e1487]: 커뮤니티
+            - listitem [ref=e1488]:
+              - link [ref=e1489] [cursor=pointer]:
+                - /url: https://help.behance.net/
+                - paragraph [ref=e1490]: 도움말
+            - listitem [ref=e1491]:
+              - button "쿠키 환경 설정" [ref=e1492] [cursor=pointer]
+            - listitem [ref=e1493]:
+              - link [ref=e1494] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy/us-rights.html
+                - paragraph [ref=e1495]: 내 개인 정보를 판매하거나 공유하지 말 것
+          - generic [ref=e1496]:
+            - link "adobe.com으로 이동" [ref=e1499] [cursor=pointer]:
+              - /url: https://www.adobe.com?promoid=RYGDMYVW
+            - generic:
+              - generic:
+                - button "Adobe 옵션 열기":
+                  - generic [ref=e1511] [cursor=pointer]
