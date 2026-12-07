@@ -1,0 +1,641 @@
+- generic [ref=f1e3]:
+  - progressbar [aria-hidden]
+  - generic [ref=f1e6]:
+    - navigation "사이트 전체":
+      - generic [ref=f1e8]:
+        - link "메인 콘텐츠로 건너뛰기" [ref=f1e9] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "바닥글로 건너뛰기" [ref=f1e10] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - list "기본 탐색 데스크탑 메뉴" [ref=f1e11]:
+          - listitem [ref=f1e12]:
+            - link "behance.net으로 이동" [ref=f1e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f1e19]:
+            - link "둘러보기" [ref=f1e20] [cursor=pointer]:
+              - /url: /?tracking_source=nav20
+          - listitem [ref=f1e22]:
+            - link "직업" [ref=f1e23] [cursor=pointer]:
+              - /url: /joblist?tracking_source=nav20
+          - listitem [ref=f1e25]:
+            - link "클라이언트 작업" [ref=f1e26] [cursor=pointer]:
+              - /url: /freelance/dashboard?tracking_source=nav20
+          - listitem [ref=f1e28]:
+            - generic [ref=f1e29] [cursor=pointer]:
+              - link "리소스" [ref=f1e32]:
+                - /url: /resources/commissions?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "리소스 옵션 열기"
+          - listitem [ref=f1e33]
+          - listitem [ref=f1e35]:
+            - generic [ref=f1e36] [cursor=pointer]:
+              - link "채용" [ref=f1e39]:
+                - /url: /hire?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "채용 옵션 열기"
+        - link "지금 구매" [ref=f1e41] [cursor=pointer]:
+          - /url: /pro?tracking_source=nav20&promoid=MYYBRNSY&comparisonmodal=true
+        - generic [ref=f1e43]:
+          - link "작업 공유" [ref=f1e46] [cursor=pointer]:
+            - /url: /portfolio/editor?tracking_source=upload
+          - generic:
+            - generic:
+              - button "내 작업 공유 옵션 열기"
+        - list [ref=f1e47]:
+          - listitem [ref=f1e48]:
+            - button "메시지" [ref=f1e52] [cursor=pointer]:
+              - img "받은 편지함" [ref=f1e53]
+          - listitem [ref=f1e58]:
+            - button "알림" [ref=f1e65] [cursor=pointer]:
+              - img "알림" [ref=f1e66]
+          - listitem [ref=f1e72] [cursor=pointer]:
+            - link "전 매주 님의 프로필" [ref=f1e75]:
+              - /url: https://www.behance.net/f73e175a
+            - generic:
+              - generic:
+                - button "사용자 옵션 열기"
+        - generic [ref=f1e76]:
+          - link "adobe.com으로 이동" [ref=f1e79] [cursor=pointer]:
+            - /url: https://www.adobe.com?promoid=RTQCN3LX
+          - generic:
+            - generic:
+              - button "Adobe 옵션 열기"
+    - generic [ref=f1e91]:
+      - main [ref=f1e92]:
+        - generic [ref=f1e94]:
+          - generic [ref=f1e96]:
+            - button "검색 결과를 필터링하세요. 필터와 결과 사이를 전환하려면 F6 키를 누르세요." [ref=f1e97] [cursor=pointer]:
+              - generic [ref=f1e102]: 필터
+            - generic [ref=f1e105]:
+              - form "Behance 검색" [ref=f1e111]:
+                - generic:
+                  - generic [ref=f1e112] [cursor=pointer]:
+                    - switch "webdisign 팔로우" [ref=f1e115]:
+                      - img "태그 추가" [ref=f1e116]
+                    - button "webdisign" [ref=f1e123]
+                  - combobox "Behance 검색": webdisign
+                - button "검색 지우기" [ref=f1e125] [cursor=pointer]
+              - navigation [ref=f1e128]:
+                - generic [ref=f1e129]:
+                  - link "프로젝트" [ref=f1e130] [cursor=pointer]:
+                    - /url: /search/projects/webdisign
+                  - link "인물" [ref=f1e131] [cursor=pointer]:
+                    - /url: /search/users/webdisign
+                  - link "에셋" [ref=f1e132] [cursor=pointer]:
+                    - /url: /search/assets/webdisign
+                  - link "이미지" [ref=f1e133] [cursor=pointer]:
+                    - /url: /search/images/webdisign
+                - button "이미지로 검색" [disabled] [ref=f1e136]
+            - button "정렬 - Recommended" [ref=f1e142] [cursor=pointer]:
+              - generic [ref=f1e146]: 추천
+          - region "검색 결과" [ref=f1e154]:
+            - generic [ref=f1e157]:
+              - region "추천 태그" [ref=f1e158]:
+                - generic [ref=f1e159]:
+                  - link "website" [ref=f1e160] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20website
+                  - link "figma" [ref=f1e163] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20figma
+                  - link "ux" [ref=f1e166] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20ux
+                  - link "ui/ux" [ref=f1e169] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20ui%2Fux
+                  - link "landing page" [ref=f1e172] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20landing%20page
+                  - link "design" [ref=f1e175] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20design
+                  - link "site" [ref=f1e178] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20site
+                  - link "сайт" [ref=f1e181] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20%D1%81%D0%B0%D0%B9%D1%82
+                  - link "лендинг" [ref=f1e184] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20%D0%BB%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3
+                  - link "web design" [ref=f1e187] [cursor=pointer]:
+                    - /url: /search/projects/webdisign%20web%20design
+              - region "검색 결과 수 및 필터" [ref=f1e190]:
+                - generic [ref=f1e191]: 200+ 결과 ("webdisign"에 대해)
+                - region "필터 태그"
+              - feed "프로젝트" [ref=f1e193]:
+                - article [ref=f1e194]:
+                  - generic "Diseño web - Aitec" [ref=f1e197]:
+                    - generic [ref=f1e198]:
+                      - generic [ref=f1e199]:
+                        - generic [ref=f1e200]:
+                          - generic:
+                            - img "Diseño web - Aitec"
+                          - button "무드보드에 추가 - Diseño web - Aitec 저장" [ref=f1e204] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Diseño web - Aitec" [ref=f1e208] [cursor=pointer]:
+                          - /url: /gallery/144037167/Diseno-web-Aitec?tracking_source=search_projects|webdisign&l=0
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Diseño web - Aitec" [ref=f1e209] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/144037167/Diseno-web-Aitec?tracking_source=search_projects%7Cwebdisign
+                                - text: Diseño web - Aitec
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Diseño web - Aitec에 대해 0개 평가
+                                - generic [aria-hidden]: "37"
+                                - generic: Diseño web - Aitec에 대해 조회수 37회
+                            - button "여러 소유자" [ref=f1e214] [cursor=pointer]
+                - article [ref=f1e215]:
+                  - generic "theweboptimizer.online. Creación de webs" [ref=f1e218]:
+                    - generic [ref=f1e219]:
+                      - generic [ref=f1e220]:
+                        - generic [ref=f1e221]:
+                          - generic:
+                            - img "theweboptimizer.online. Creación de webs"
+                          - button "무드보드에 추가 - theweboptimizer.online. Creación de webs 저장" [ref=f1e225] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - theweboptimizer.online. Creación de webs" [ref=f1e229] [cursor=pointer]:
+                          - /url: /gallery/140409823/theweboptimizeronline-Creacion-de-webs?tracking_source=search_projects|webdisign&l=1
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - theweboptimizer.online. Creación de webs" [ref=f1e230] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/140409823/theweboptimizeronline-Creacion-de-webs?tracking_source=search_projects%7Cwebdisign
+                                - text: theweboptimizer.online. Creación de webs
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: theweboptimizer.online. Creación de webs에 대해 0개 평가
+                                - generic [aria-hidden]: "6"
+                                - generic: theweboptimizer.online. Creación de webs에 대해 조회수 6회
+                            - link "Santiago Rivas" [ref=f1e236] [cursor=pointer]:
+                              - /url: https://www.behance.net/santiagorivas5?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e237]:
+                  - generic "FINTECH APP" [ref=f1e240]:
+                    - generic [ref=f1e241]:
+                      - generic [ref=f1e242]:
+                        - generic [ref=f1e243]:
+                          - generic:
+                            - img "FINTECH APP"
+                          - button "무드보드에 추가 - FINTECH APP 저장" [ref=f1e247] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - FINTECH APP" [ref=f1e251] [cursor=pointer]:
+                          - /url: /gallery/195758629/FINTECH-APP?tracking_source=search_projects|webdisign&l=2
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - FINTECH APP" [ref=f1e252] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/195758629/FINTECH-APP?tracking_source=search_projects%7Cwebdisign
+                                - text: FINTECH APP
+                              - generic:
+                                - generic [aria-hidden]: "1"
+                                - generic: FINTECH APP에 대해 1개 평가
+                                - generic [aria-hidden]: "8"
+                                - generic: FINTECH APP에 대해 조회수 8회
+                            - link "Ugwuanyi Monday" [ref=f1e258] [cursor=pointer]:
+                              - /url: https://www.behance.net/ugwuanyimonday?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e259]:
+                  - generic "VEGA" [ref=f1e262]:
+                    - generic [ref=f1e263]:
+                      - generic [ref=f1e264]:
+                        - generic [ref=f1e265]:
+                          - generic:
+                            - img "VEGA"
+                          - button "무드보드에 추가 - VEGA 저장" [ref=f1e269] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - VEGA" [ref=f1e273] [cursor=pointer]:
+                          - /url: /gallery/5454633/VEGA?tracking_source=search_projects|webdisign&l=3
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - VEGA" [ref=f1e274] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/5454633/VEGA?tracking_source=search_projects%7Cwebdisign
+                                - text: VEGA
+                              - generic:
+                                - generic [aria-hidden]: "6"
+                                - generic: VEGA에 대해 6개 평가
+                                - generic [aria-hidden]: "236"
+                                - generic: VEGA에 대해 조회수 236회
+                            - link "so young Lee" [ref=f1e280] [cursor=pointer]:
+                              - /url: https://www.behance.net/yummy_y?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e281]:
+                  - generic "Jewelry brand \"Olika\"" [ref=f1e284]:
+                    - generic [ref=f1e285]:
+                      - generic [ref=f1e286]:
+                        - generic [ref=f1e287]:
+                          - generic:
+                            - img "Jewelry brand \"Olika\""
+                          - button "무드보드에 추가 - Jewelry brand \"Olika\" 저장" [ref=f1e291] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Jewelry brand \"Olika\"" [ref=f1e295] [cursor=pointer]:
+                          - /url: /gallery/182901403/Jewelry-brand-Olika?tracking_source=search_projects|webdisign&l=4
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Jewelry brand \"Olika\"" [ref=f1e296] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/182901403/Jewelry-brand-Olika?tracking_source=search_projects%7Cwebdisign
+                                - text: Jewelry brand "Olika"
+                              - generic:
+                                - generic [aria-hidden]: "2"
+                                - generic: Jewelry brand "Olika"에 대해 2개 평가
+                                - generic [aria-hidden]: "25"
+                                - generic: Jewelry brand "Olika"에 대해 조회수 25회
+                            - link "Карина Алексеенко" [ref=f1e302] [cursor=pointer]:
+                              - /url: https://www.behance.net/fb7a6d3f?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e303]:
+                  - generic "Maxxis" [ref=f1e306]:
+                    - generic [ref=f1e307]:
+                      - generic [ref=f1e308]:
+                        - generic [ref=f1e309]:
+                          - generic:
+                            - img "Maxxis"
+                          - button "무드보드에 추가 - Maxxis 저장" [ref=f1e313] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Maxxis" [ref=f1e317] [cursor=pointer]:
+                          - /url: /gallery/20142673/Maxxis?tracking_source=search_projects|webdisign&l=5
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Maxxis" [ref=f1e318] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/20142673/Maxxis?tracking_source=search_projects%7Cwebdisign
+                                - text: Maxxis
+                              - generic:
+                                - generic [aria-hidden]: "8"
+                                - generic: Maxxis에 대해 8개 평가
+                                - generic [aria-hidden]: "86"
+                                - generic: Maxxis에 대해 조회수 86회
+                            - link "Helam Emilio Zapata Moreno" [ref=f1e324] [cursor=pointer]:
+                              - /url: https://www.behance.net/hamel17?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e325]:
+                  - generic "Кондитерская Torte e dessert" [ref=f1e328]:
+                    - generic [ref=f1e329]:
+                      - generic [ref=f1e330]:
+                        - generic [ref=f1e331]:
+                          - generic:
+                            - img "Кондитерская Torte e dessert"
+                          - button "무드보드에 추가 - Кондитерская Torte e dessert 저장" [ref=f1e335] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Кондитерская Torte e dessert" [ref=f1e339] [cursor=pointer]:
+                          - /url: /gallery/128861293/konditerskaja-Torte-e-dessert?tracking_source=search_projects|webdisign&l=6
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Кондитерская Torte e dessert" [ref=f1e340] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/128861293/konditerskaja-Torte-e-dessert?tracking_source=search_projects%7Cwebdisign
+                                - text: Кондитерская Torte e dessert
+                              - generic:
+                                - generic [aria-hidden]: "2"
+                                - generic: Кондитерская Torte e dessert에 대해 2개 평가
+                                - generic [aria-hidden]: "44"
+                                - generic: Кондитерская Torte e dessert에 대해 조회수 44회
+                            - link "Arel Kim" [ref=f1e346] [cursor=pointer]:
+                              - /url: https://www.behance.net/arelkim1?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e347]:
+                  - generic "Персональный сайт" [ref=f1e350]:
+                    - generic [ref=f1e351]:
+                      - generic [ref=f1e352]:
+                        - generic [ref=f1e353]:
+                          - generic:
+                            - img "Персональный сайт"
+                          - button "무드보드에 추가 - Персональный сайт 저장" [ref=f1e357] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Персональный сайт" [ref=f1e361] [cursor=pointer]:
+                          - /url: /gallery/148872895/personalnyj-sajt?tracking_source=search_projects|webdisign&l=7
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Персональный сайт" [ref=f1e362] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/148872895/personalnyj-sajt?tracking_source=search_projects%7Cwebdisign
+                                - text: Персональный сайт
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Персональный сайт에 대해 0개 평가
+                                - generic [aria-hidden]: "34"
+                                - generic: Персональный сайт에 대해 조회수 34회
+                            - link "Alexandr Thevirov" [ref=f1e368] [cursor=pointer]:
+                              - /url: https://www.behance.net/shurikthevirov?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e369]:
+                  - generic "Landing Page" [ref=f1e372]:
+                    - generic [ref=f1e373]:
+                      - generic [ref=f1e374]:
+                        - generic [ref=f1e375]:
+                          - generic:
+                            - img "Landing Page"
+                          - button "무드보드에 추가 - Landing Page 저장" [ref=f1e379] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Landing Page" [ref=f1e383] [cursor=pointer]:
+                          - /url: /gallery/239090163/Landing-Page?tracking_source=search_projects|webdisign&l=8
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Landing Page" [ref=f1e384] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/239090163/Landing-Page?tracking_source=search_projects%7Cwebdisign
+                                - text: Landing Page
+                              - generic:
+                                - generic [aria-hidden]: "33"
+                                - generic: Landing Page에 대해 33개 평가
+                                - generic [aria-hidden]: "65"
+                                - generic: Landing Page에 대해 조회수 65회
+                            - link "Oleg Melnik" [ref=f1e390] [cursor=pointer]:
+                              - /url: https://www.behance.net/deimosdesign?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e391]:
+                  - generic "Solara" [ref=f1e394]:
+                    - generic [ref=f1e395]:
+                      - generic [ref=f1e396]:
+                        - generic [ref=f1e397]:
+                          - generic:
+                            - img "Solara"
+                          - button "무드보드에 추가 - Solara 저장" [ref=f1e401] [cursor=pointer]: 저장
+                          - generic [ref=f1e404]: 홍보됨
+                        - link "프로젝트로의 링크 - Solara" [ref=f1e408] [cursor=pointer]:
+                          - /url: /gallery/254164279/Solara?tracking_source=search_projects|webdisign&l=9&bid=339887
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Solara" [ref=f1e409] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/254164279/Solara?tracking_source=search_projects%7Cwebdisign
+                                - text: Solara
+                              - generic:
+                                - generic [aria-hidden]: "222"
+                                - generic: Solara에 대해 222개 평가
+                                - generic [aria-hidden]: 1.8천
+                                - generic: Solara에 대해 조회수 1,809회
+                            - button "여러 소유자" [ref=f1e414] [cursor=pointer]
+                - article [ref=f1e415]:
+                  - generic "WIAM" [ref=f1e418]:
+                    - generic [ref=f1e419]:
+                      - generic [ref=f1e420]:
+                        - generic [ref=f1e421]:
+                          - generic:
+                            - img "WIAM"
+                          - button "무드보드에 추가 - WIAM 저장" [ref=f1e425] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - WIAM" [ref=f1e429] [cursor=pointer]:
+                          - /url: /gallery/148400997/WIAM?tracking_source=search_projects|webdisign&l=10
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - WIAM" [ref=f1e430] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/148400997/WIAM?tracking_source=search_projects%7Cwebdisign
+                                - text: WIAM
+                              - generic:
+                                - generic [aria-hidden]: "168"
+                                - generic: WIAM에 대해 168개 평가
+                                - generic [aria-hidden]: "944"
+                                - generic: WIAM에 대해 조회수 944회
+                            - button "여러 소유자" [ref=f1e435] [cursor=pointer]
+                - article [ref=f1e436]:
+                  - generic "Justvps" [ref=f1e439]:
+                    - generic [ref=f1e440]:
+                      - generic [ref=f1e441]:
+                        - generic [ref=f1e442]:
+                          - generic:
+                            - img "Justvps"
+                          - button "무드보드에 추가 - Justvps 저장" [ref=f1e446] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Justvps" [ref=f1e450] [cursor=pointer]:
+                          - /url: /gallery/102198669/Justvps?tracking_source=search_projects|webdisign&l=11
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Justvps" [ref=f1e451] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/102198669/Justvps?tracking_source=search_projects%7Cwebdisign
+                                - text: Justvps
+                              - generic:
+                                - generic [aria-hidden]: "11"
+                                - generic: Justvps에 대해 11개 평가
+                                - generic [aria-hidden]: "146"
+                                - generic: Justvps에 대해 조회수 146회
+                            - link "Promodex Agency" [ref=f1e457] [cursor=pointer]:
+                              - /url: https://www.behance.net/promodex?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e458]:
+                  - generic "industrial" [ref=f1e461]:
+                    - generic [ref=f1e462]:
+                      - generic [ref=f1e463]:
+                        - generic [ref=f1e464]:
+                          - generic:
+                            - img "industrial"
+                          - button "무드보드에 추가 - industrial 저장" [ref=f1e468] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - industrial" [ref=f1e472] [cursor=pointer]:
+                          - /url: /gallery/57369147/industrial?tracking_source=search_projects|webdisign&l=12
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - industrial" [ref=f1e473] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/57369147/industrial?tracking_source=search_projects%7Cwebdisign
+                                - text: industrial
+                              - generic:
+                                - generic [aria-hidden]: "4"
+                                - generic: industrial에 대해 4개 평가
+                                - generic [aria-hidden]: "114"
+                                - generic: industrial에 대해 조회수 114회
+                            - link "Alex Ales" [ref=f1e479] [cursor=pointer]:
+                              - /url: https://www.behance.net/alexalesnew32d0?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e480]:
+                  - generic "Good Iuck, сервис ставок" [ref=f1e483]:
+                    - generic [ref=f1e484]:
+                      - generic [ref=f1e485]:
+                        - generic [ref=f1e486]:
+                          - generic:
+                            - img "Good Iuck, сервис ставок"
+                          - button "무드보드에 추가 - Good Iuck, сервис ставок 저장" [ref=f1e490] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Good Iuck, сервис ставок" [ref=f1e494] [cursor=pointer]:
+                          - /url: /gallery/119344873/Good-Iuck-servis-stavok?tracking_source=search_projects|webdisign&l=13
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Good Iuck, сервис ставок" [ref=f1e495] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/119344873/Good-Iuck-servis-stavok?tracking_source=search_projects%7Cwebdisign
+                                - text: Good Iuck, сервис ставок
+                              - generic:
+                                - generic [aria-hidden]: "4"
+                                - generic: Good Iuck, сервис ставок에 대해 4개 평가
+                                - generic [aria-hidden]: "132"
+                                - generic: Good Iuck, сервис ставок에 대해 조회수 132회
+                            - link "Studio RRO" [ref=f1e501] [cursor=pointer]:
+                              - /url: https://www.behance.net/studio_rro?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e502]:
+                  - generic "Homepage concept" [ref=f1e505]:
+                    - generic [ref=f1e506]:
+                      - generic [ref=f1e507]:
+                        - generic [ref=f1e508]:
+                          - generic:
+                            - img "Homepage concept"
+                          - button "무드보드에 추가 - Homepage concept 저장" [ref=f1e512] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Homepage concept" [ref=f1e516] [cursor=pointer]:
+                          - /url: /gallery/117221439/Homepage-concept?tracking_source=search_projects|webdisign&l=14
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Homepage concept" [ref=f1e517] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/117221439/Homepage-concept?tracking_source=search_projects%7Cwebdisign
+                                - text: Homepage concept
+                              - generic:
+                                - generic [aria-hidden]: "1"
+                                - generic: Homepage concept에 대해 1개 평가
+                                - generic [aria-hidden]: "27"
+                                - generic: Homepage concept에 대해 조회수 27회
+                            - link "Yurii Chislov" [ref=f1e523] [cursor=pointer]:
+                              - /url: https://www.behance.net/chislovyuref37?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e524]:
+                  - generic "Landing page creation for Dance studio manifest" [ref=f1e527]:
+                    - generic [ref=f1e528]:
+                      - generic [ref=f1e529]:
+                        - generic [ref=f1e530]:
+                          - generic:
+                            - img "Landing page creation for Dance studio manifest"
+                          - button "무드보드에 추가 - Landing page creation for Dance studio manifest 저장" [ref=f1e534] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Landing page creation for Dance studio manifest" [ref=f1e538] [cursor=pointer]:
+                          - /url: /gallery/77498187/Landing-page-creation-for-Dance-studio-manifest?tracking_source=search_projects|webdisign&l=15
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Landing page creation for Dance studio manifest" [ref=f1e539] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/77498187/Landing-page-creation-for-Dance-studio-manifest?tracking_source=search_projects%7Cwebdisign
+                                - text: Landing page creation for Dance studio m...
+                              - generic:
+                                - generic [aria-hidden]: "10"
+                                - generic: Landing page creation for Dance studio manifest에 대해 10개 평가
+                                - generic [aria-hidden]: "150"
+                                - generic: Landing page creation for Dance studio manifest에 대해 조회수 150회
+                            - link "Alik Ganiev" [ref=f1e545] [cursor=pointer]:
+                              - /url: https://www.behance.net/ganiev-marketing?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e546]:
+                  - generic "Авторские украшения из натурального жемчуга" [ref=f1e549]:
+                    - generic [ref=f1e550]:
+                      - generic [ref=f1e551]:
+                        - generic [ref=f1e552]:
+                          - generic:
+                            - img "Авторские украшения из натурального жемчуга"
+                          - button "무드보드에 추가 - Авторские украшения из натурального жемчуга 저장" [ref=f1e556] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Авторские украшения из натурального жемчуга" [ref=f1e560] [cursor=pointer]:
+                          - /url: /gallery/134297055/avtorskie-ukrashenija-iz-naturalnogo-zhemchuga?tracking_source=search_projects|webdisign&l=16
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Авторские украшения из натурального жемчуга" [ref=f1e561] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/134297055/avtorskie-ukrashenija-iz-naturalnogo-zhemchuga?tracking_source=search_projects%7Cwebdisign
+                                - text: Авторские украшения из натурального жемч...
+                              - generic:
+                                - generic [aria-hidden]: "40"
+                                - generic: Авторские украшения из натурального жемчуга에 대해 40개 평가
+                                - generic [aria-hidden]: "361"
+                                - generic: Авторские украшения из натурального жемчуга에 대해 조회수 361회
+                            - link "Elena Botyan" [ref=f1e567] [cursor=pointer]:
+                              - /url: https://www.behance.net/elenabotyan?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e568]:
+                  - generic "Website project for a psychologist" [ref=f1e571]:
+                    - generic [ref=f1e572]:
+                      - generic [ref=f1e573]:
+                        - generic [ref=f1e574]:
+                          - generic:
+                            - img "Website project for a psychologist"
+                          - button "무드보드에 추가 - Website project for a psychologist 저장" [ref=f1e578] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Website project for a psychologist" [ref=f1e582] [cursor=pointer]:
+                          - /url: /gallery/175800767/Website-project-for-a-psychologist?tracking_source=search_projects|webdisign&l=17
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Website project for a psychologist" [ref=f1e583] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/175800767/Website-project-for-a-psychologist?tracking_source=search_projects%7Cwebdisign
+                                - text: Website project for a psychologist
+                              - generic:
+                                - generic [aria-hidden]: "45"
+                                - generic: Website project for a psychologist에 대해 45개 평가
+                                - generic [aria-hidden]: "346"
+                                - generic: Website project for a psychologist에 대해 조회수 346회
+                            - link "Angelina Rossolova" [ref=f1e589] [cursor=pointer]:
+                              - /url: https://www.behance.net/rossolovaang?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e590]:
+                  - generic "PR Bureau" [ref=f1e593]:
+                    - generic [ref=f1e594]:
+                      - generic [ref=f1e595]:
+                        - generic [ref=f1e596]:
+                          - generic:
+                            - img "PR Bureau"
+                          - button "무드보드에 추가 - PR Bureau 저장" [ref=f1e600] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - PR Bureau" [ref=f1e604] [cursor=pointer]:
+                          - /url: /gallery/132133461/PR-Bureau?tracking_source=search_projects|webdisign&l=18
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - PR Bureau" [ref=f1e605] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/132133461/PR-Bureau?tracking_source=search_projects%7Cwebdisign
+                                - text: PR Bureau
+                              - generic:
+                                - generic [aria-hidden]: "2"
+                                - generic: PR Bureau에 대해 2개 평가
+                                - generic [aria-hidden]: "37"
+                                - generic: PR Bureau에 대해 조회수 37회
+                            - link "Вера Скимбэтор" [ref=f1e611] [cursor=pointer]:
+                              - /url: https://www.behance.net/68d045b1?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e612]:
+                  - generic "Darory for Information Technology Website" [ref=f1e615]:
+                    - generic [ref=f1e616]:
+                      - generic [ref=f1e617]:
+                        - generic [ref=f1e618]:
+                          - generic:
+                            - img "Darory for Information Technology Website"
+                          - button "무드보드에 추가 - Darory for Information Technology Website 저장" [ref=f1e622] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Darory for Information Technology Website" [ref=f1e626] [cursor=pointer]:
+                          - /url: /gallery/31935071/Darory-for-Information-Technology-Website?tracking_source=search_projects|webdisign&l=19
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Darory for Information Technology Website" [ref=f1e627] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/31935071/Darory-for-Information-Technology-Website?tracking_source=search_projects%7Cwebdisign
+                                - text: Darory for Information Technology Website
+                              - generic:
+                                - generic [aria-hidden]: "2"
+                                - generic: Darory for Information Technology Website에 대해 2개 평가
+                                - generic [aria-hidden]: "117"
+                                - generic: Darory for Information Technology Website에 대해 조회수 117회
+                            - link "Rana Moustafa" [ref=f1e633] [cursor=pointer]:
+                              - /url: https://www.behance.net/RanaMoustafa?tracking_source=search_projects%7Cwebdisign
+                - article [ref=f1e634]
+      - contentinfo "기본" [ref=f1e644]:
+        - generic [ref=f1e645]:
+          - link "메인 콘텐츠로 이동" [ref=f1e646] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - button "Behance 추가 정보" [ref=f1e650] [cursor=pointer]
+          - 'button "현재 선택된 언어: 한국어" [ref=f1e654] [cursor=pointer]':
+            - generic [ref=f1e659]: 한국어
+          - list [ref=f1e661]:
+            - listitem [ref=f1e662] [cursor=pointer]:
+              - link [ref=f1e663]:
+                - /url: /pro?tracking_source=footer_pro_marketing_page_search_projects
+                - paragraph [ref=f1e664]: Behance Pro 사용해 보기
+          - list [ref=f1e666]:
+            - listitem [ref=f1e667]:
+              - link [ref=f1e668] [cursor=pointer]:
+                - /url: https://www.adobe.com/legal/terms.html
+                - paragraph [ref=f1e669]: 사용약관
+            - listitem [ref=f1e670]:
+              - link [ref=f1e671] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy.html
+                - paragraph [ref=f1e672]: 개인정보
+            - listitem [ref=f1e673]:
+              - link [ref=f1e674] [cursor=pointer]:
+                - /url: /misc/community?tracking_source=footer_infinity_search_projects
+                - paragraph [ref=f1e675]: 커뮤니티
+            - listitem [ref=f1e676]:
+              - link [ref=f1e677] [cursor=pointer]:
+                - /url: https://help.behance.net/
+                - paragraph [ref=f1e678]: 도움말
+            - listitem [ref=f1e679]:
+              - button "쿠키 환경 설정" [ref=f1e680] [cursor=pointer]
+            - listitem [ref=f1e681]:
+              - link [ref=f1e682] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy/us-rights.html
+                - paragraph [ref=f1e683]: 내 개인 정보를 판매하거나 공유하지 말 것
+          - generic [ref=f1e684]:
+            - link "adobe.com으로 이동" [ref=f1e687] [cursor=pointer]:
+              - /url: https://www.adobe.com?promoid=RYGDMYVW
+            - generic:
+              - generic:
+                - button "Adobe 옵션 열기":
+                  - generic [ref=f1e699] [cursor=pointer]

@@ -1,0 +1,5 @@
+[     987ms] [ERROR] Hydration completed but contains mismatches. @ https://www.behance.net/gallery/195758629/FINTECH-APP:13
+[    1020ms] [LOG] Going to iterate over instancesSettings @ https://www.behance.net/gallery/195758629/FINTECH-APP:13
+[    1288ms] [LOG] Running frontend commit f07de100df5ed42ca5dcba5458095c30e52a994d @ https://www.figma.com/embed/interstitial?embed_host=share&embed_path=%2Ffile%2FFAAFIsBUxeE41NYKeZPOWP%3Fembed_host%3Dshare%26kind%3Dfile%26mode%3Ddesign%26node-id%3D0%253A1%26page-selector%3D0%26t%3DMLz0erSsHjYqP5zi-1%26type%3Ddesign%26viewer%3D1&theme&version=1:495
+[    1893ms] [LOG] Reloading the embed... reason: refreshOnReadyForEmbed @ https://www.figma.com/webpack-artifacts/assets/embed_interstitial-5a5cb314d26702b8.min.js.br:157
+[    2953ms] [LOG] Running frontend commit f07de100df5ed42ca5dcba5458095c30e52a994d @ https://www.figma.com/file/FAAFIsBUxeE41NYKeZPOWP?embed_host=share&kind=file&mode=design&node-id=0%3A1&page-selector=0&t=MLz0erSsHjYqP5zi-1&type=design&viewer=1:495
